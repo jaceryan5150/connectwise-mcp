@@ -1,0 +1,9 @@
+export const RATE_LIMIT_PER_MINUTE = 80;
+export const MAX_RETRIES = 3;
+export const RETRY_BACKOFF_MS = [1000, 2000, 4000];
+export const CIRCUIT_BREAKER_THRESHOLD = 5;
+export const CIRCUIT_BREAKER_TIMEOUT_MS = 30_000;
+export const MAX_PAGINATED_RESULTS = 1000;
+export const DEFAULT_PAGE_SIZE = 25;
+export const RESPONSE_CHARACTER_LIMIT = 25_000;
+export const RETRYABLE_STATUS_CODES = new Set([429, 500, 502, 503, 504]);
